@@ -23,6 +23,14 @@ board
 reply > 스터디
 
 
+commit 
+to do 하나마다 
+
+full request 같이 모여서 5시에 한 번 오늘 한 작업 얘기하면서 
+
+main 건들면 혼자 복구하고 발표시킬꺼임
+
+
 controllers
 public js css
 repositoty
