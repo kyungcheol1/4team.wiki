@@ -31,4 +31,4 @@ CREATE TABLE `user` (
 );
 ```
 
-링크 : [DB][https://dbdiagram.io/d/63aa56a17d39e42284e7a0ff]
+링크 : [DB](https://dbdiagram.io/d/63aa56a17d39e42284e7a0ff)
