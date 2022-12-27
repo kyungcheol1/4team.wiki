@@ -23,12 +23,19 @@ CREATE TABLE `user` (
   `nickName` VARCHAR(50) NOT NULL,
   `birth` CHAR(10) NOT NULL,
   `gender` CHAR(4) DEFAULT "남자",
-  `phone` VARCHAR(11) NOT NULL,
-  `tel` VARCHAR(11),
+  `phone` VARCHAR(15) NOT NULL,
+  `tel` VARCHAR(15),
   `level` INT DEFAULT 1,
   `registerDate` DATETIME DEFAULT (now()),
   `isUse` TINYINT(1) DEFAULT 1
 );
 ```
+# 테스트 데이터
+```sql
+INSERT INTO board (title, writer, content) VALUES ('테스트 제목', '관리자', '가나다라마바사');
+
+INSERT INTO board (title, writer, content) VALUES ('테스트 제목2', '부관리자', '아자차카타파하');
+```
+
 
 링크 : [DB](https://dbdiagram.io/d/63aa56a17d39e42284e7a0ff)
