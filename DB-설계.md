@@ -2,7 +2,7 @@
 ![image](https://user-images.githubusercontent.com/83705076/209607469-5afeb2ff-8809-49cd-8e7b-eb72fbe9137e.png)
 
 # DB 생성 코드
-```sql
+```SQl
 CREATE DATABASE TEAM4;
 
 USE TEAM4;
