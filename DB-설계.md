@@ -25,10 +25,10 @@ CREATE TABLE `user` (
   `gender` CHAR(4) DEFAULT "남자",
   `phone` VARCHAR(11) NOT NULL,
   `tel` VARCHAR(11),
-  `level` INT DEFAULT "1",
-  `registerDate` DATETIME DEFAULT (now())
+  `level` INT DEFAULT 1,
+  `registerDate` DATETIME DEFAULT (now()),
+  `isUse` TINYINT(1) DEFAULT 1
 );
-
 ```
 
-링크 : [DB][(https://dbdiagram.io/d/63aa56a17d39e42284e7a0ff)](https://dbdiagram.io/d/63aa56a17d39e42284e7a0ff)
+링크 : [DB][https://dbdiagram.io/d/63aa56a17d39e42284e7a0ff]
