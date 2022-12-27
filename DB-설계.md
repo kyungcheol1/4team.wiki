@@ -35,6 +35,14 @@ CREATE TABLE `user` (
 INSERT INTO board (title, writer, content) VALUES ('테스트 제목', '관리자', '가나다라마바사');
 
 INSERT INTO board (title, writer, content) VALUES ('테스트 제목2', '부관리자', '아자차카타파하');
+
+INSERT INTO user (id, pw, name, nickName, birth, phone, isUse) VALUES ('dumy', '1234', 'dumy', 'trash', '00001122', '010-1234-5678', 0);
+
+INSERT INTO user (id, pw, name, nickName, birth, phone, level) VALUES ('Team4_admin', 'team4admin!@', 'admin', '관리자', '00000101', '010-1234-5678', 3);
+
+INSERT INTO user (id, pw, name, nickName, birth, phone, level) VALUES ('sub_admin', 'subadmin!@', 'sub_admin', '부관리자', '00000101', '010-1234-5678', 2);
+
+
 ```
 
 
