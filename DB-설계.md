@@ -1,5 +1,5 @@
 # DB 테이블
-![image](https://user-images.githubusercontent.com/83705076/209614175-1083e4c9-7908-4862-8e1b-0929fe06fdcc.png)
+![image](https://user-images.githubusercontent.com/83705076/209615336-18213d58-6301-4bdb-b29b-4254dc32d15c.png)
 
 # DB 생성 코드
 ```SQl
