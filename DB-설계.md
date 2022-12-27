@@ -2,7 +2,7 @@
 ![image](https://user-images.githubusercontent.com/83705076/209642812-ad5e2a03-5b3c-4a22-8473-d58e23b380ae.png)
 
 # DB 생성 코드
-```sql
+```SQL
 CREATE DATABASE TEAM4 DEFAULT CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci;
 
 USE TEAM4;
@@ -41,7 +41,7 @@ CREATE TABLE reply (
 ALTER TABLE reply ADD FOREIGN KEY (postingNum)  REFERENCES board (idx) ON DELETE CASCADE;
 ```
 # 테스트 데이터
-```sql
+```SQL
 INSERT INTO user (id, pw, userName, nickName, birth, phone, isUse) VALUES ('dumy', '1234', 'dumy', 'trash', '00001122', '010-1234-5678', 0);
 
 INSERT INTO user (id, pw, userName, nickName, birth, phone, userLevel) VALUES ('Team4_admin', 'team4admin!@', 'admin', '관리자', '00000101', '010-1234-5678', 3);
