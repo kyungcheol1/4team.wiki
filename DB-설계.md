@@ -1,6 +1,7 @@
-[DB][(https://dbdiagram.io/d/63aa56a17d39e42284e7a0ff)](https://dbdiagram.io/d/63aa56a17d39e42284e7a0ff)
+# DB 테이블
 ![image](https://user-images.githubusercontent.com/83705076/209607469-5afeb2ff-8809-49cd-8e7b-eb72fbe9137e.png)
 
+# DB 생성 코드
 ```sql
 CREATE DATABASE TEAM4;
 
@@ -29,3 +30,5 @@ CREATE TABLE `user` (
 );
 
 ```
+
+링크 : [DB][(https://dbdiagram.io/d/63aa56a17d39e42284e7a0ff)](https://dbdiagram.io/d/63aa56a17d39e42284e7a0ff)
