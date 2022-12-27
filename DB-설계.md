@@ -53,6 +53,10 @@ INSERT INTO user (id, pw, userName, nickName, birth, gender, phone) VALUES ('tes
 INSERT INTO board (title, writer, content) VALUES ('테스트 제목', '관리자', '가나다라마바사');
 
 INSERT INTO board (title, writer, content) VALUES ('테스트 제목2', '부관리자', '아자차카타파하');
+
+INSERT INTO reply (content, writer, postingNum) VALUES ('테스트 제목의 댓글', '관리자', 1);
+
+INSERT INTO reply (content, writer, postingNum) VALUES ('테스트 제목의 댓글2', '관리자', 1);
 ```
 
 
