@@ -42,7 +42,7 @@ INSERT INTO user (id, pw, name, nickName, birth, phone, level) VALUES ('Team4_ad
 
 INSERT INTO user (id, pw, name, nickName, birth, phone, level) VALUES ('sub_admin', 'subadmin!@', 'sub_admin', '부관리자', '00000101', '010-1234-5678', 2);
 
-
+INSERT INTO user (id, pw, name, nickName, birth, gender, phone) VALUES ('test', '1234', 'test_user', '테스트계정', '00000201', '여자', '010-1234-5678');
 ```
 
 
