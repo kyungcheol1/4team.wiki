@@ -8,7 +8,7 @@
 
 | 이름 | 담당 | Github|
 | :---: | :---: | :---:|
-| 박경철 | USER | <a href="https://github.com/kyungcheol1"><img src="https://img.shields.io/badge/kyungcheol1?style=for-the-badge&logo=github&logoColor=white&link=https://github.com/kyungcheol1"></a>
+| 박경철 | USER | <a href="https://github.com/kyungcheol1"><img src="https://img.shields.io/badge/kyungcheol1?style=for-the-badge&logo=github&logoColor=white&link=https://github.com/kyungcheol1" /></a>
 | 이민수 | MAIN, ADMIN | <a href="https://github.com/cloudcoke"></a>
 | 이은지 | BOARD | <a href="https://github.com/mooddddd"></a>
 
