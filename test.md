@@ -10,7 +10,7 @@
 | :---: | :---: | :---:|
 | 박경철 | USER | <a href="https://github.com/kyungcheol1"><img src="https://img.shields.io/badge/kyungcheol1-8f00ff?style=for-the-badge&logo=github"/></a> |
 | 이민수 | MAIN, ADMIN | <a href="https://github.com/cloudcoke"><img src="https://img.shields.io/badge/cloudcoke-6163ff?style=for-the-badge&logo=github"/></a> |
-| 이은지 | BOARD | <a href="https://github.com/mooddddd"><img src="https://img.shields.io/badge/mooddddd-b1b2ff?style=for-the-badge&logo=github"/></a> |
+| 이은지 | BOARD | <a href="https://github.com/mooddddd"><img src="https://img.shields.io/badge/mooddddd-9a62e6?style=for-the-badge&logo=github"/></a> |
 
 ![footer](https://capsule-render.vercel.app/api?type=waving&color=timeGradient&height=200&section=footer&text=Thanks&fontAlignY=70&fontSize=35)
 
