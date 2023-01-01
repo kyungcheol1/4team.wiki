@@ -8,9 +8,9 @@
 
 | 이름 | 담당 | Github|
 | :---: | :---: | :---:|
-| 박경철 | USER | <a href="https://github.com/kyungcheol1"><img src="https://img.shields.io/badge/kyungcheol1/></a>
-| 이민수 | MAIN, ADMIN | <a href="https://github.com/cloudcoke"></a>
-| 이은지 | BOARD | <a href="https://github.com/mooddddd"></a>
+| 박경철 | USER | <a href="https://github.com/kyungcheol1"><img src="https://img.shields.io/badge/kyungcheol1/></a> |
+| 이민수 | MAIN, ADMIN | <a href="https://github.com/cloudcoke"></a> |
+| 이은지 | BOARD | <a href="https://github.com/mooddddd"></a> |
 
 ![footer](https://capsule-render.vercel.app/api?type=waving&color=timeGradient&height=200&section=footer&text=Thanks&fontAlignY=70&fontSize=35)
 
