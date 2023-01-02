@@ -16,9 +16,13 @@
 
 # 사용 스택
 
+## Front-End
+
 <img src="https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
 <img src="https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white"/></a>
 <img src="https://img.shields.io/badge/Javascript-FFCD00?style=for-the-badge&logo=JavaScript&logoColor=white"/></a>
+
+## Back-End
 
 ![footer](https://capsule-render.vercel.app/api?type=waving&color=timeGradient&height=200&section=footer&text=Thanks&fontAlignY=70&fontSize=35)
 
