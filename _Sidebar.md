@@ -14,4 +14,4 @@
 * [Day 5](https://github.com/kyungcheol1/4team/wiki/%ED%8C%80%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-5%EC%9D%BC%EC%B0%A8)
 
 ## Review
-* [일정 및 리뷰](https://github.com/kyungcheol1/4team/wiki/%EC%9D%BC%EC%A0%95-%EB%B0%8F-%EC%9D%B4%EC%8A%88-review)
+* [일정 및 이슈 리뷰](https://github.com/kyungcheol1/4team/wiki/%EC%9D%BC%EC%A0%95-%EB%B0%8F-%EC%9D%B4%EC%8A%88-review)
