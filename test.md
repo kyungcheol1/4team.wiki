@@ -30,7 +30,7 @@
 
 # Wiki
 
-[WiKi](https://github.com/kyungcheol1/4team/wiki)
+[WiKi Page](https://github.com/kyungcheol1/4team/wiki)
 
 
 ![footer](https://capsule-render.vercel.app/api?type=waving&color=timeGradient&height=200&section=footer&text=Thanks&fontAlignY=70&fontSize=35)
