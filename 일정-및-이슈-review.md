@@ -39,7 +39,7 @@
 
 # 배운내용
 
-1.fetch (맛만 살짝, 문법만 살짝)    
-2.paging 기본 개념    
+1. fetch (맛만 살짝, 문법만 살짝)    
+2. paging 기본 개념    
 3. input, change event   
 4. nunjuck 문법    
