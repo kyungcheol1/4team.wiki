@@ -1,13 +1,8 @@
-개발일정
+# 개발일정
 
-초기 > 
-front 2일 화요일까지 완료가 목표 > 
-backend 금요일까지 완료가 목표 
-수정 >
-front 를 간단히 월요일까지 완료
-backend 화요일날 user cookie 생성까지 완료를 해줘야 
-board와 admin이 수월해지기 때문에 user부터 완료
-이후 금요일부터 자잘한 오류와 추가기능 생성(댓글, paging, admin(관리자 외 출입금지)) 등 구현
+- 초기 : Front 2일 화요일까지 완료가 목표 -> Backend 금요일까지 완료가 목표 
+- 수정 : Front 를 간단히 월요일까지 완료 -> Backend 화요일날 user cookie 생성까지 완료를 해줘야  board와 admin이 수월해지기 때문에 user부터 완료
+-> 이후 금요일부터 자잘한 오류와 추가기능 생성(댓글, paging, admin(관리자 외 출입금지)) 등 구현
 
 이슈사항/ 해결방법
 
