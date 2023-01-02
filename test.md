@@ -6,6 +6,7 @@
 
 # 작업 내용
 <img width="600" src="https://user-images.githubusercontent.com/83705076/210191756-ca45c9eb-b20b-4aa7-8d22-9cf1e0d2ea96.gif">
+GIF를 클릭하시면 영상으로 보실 수 있습니다.
 
 # Team
 
