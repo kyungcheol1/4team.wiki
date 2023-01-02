@@ -16,11 +16,6 @@
 
 
 
-<img width="1208" alt="main" src="https://user-images.githubusercontent.com/118948009/210191352-45eddf49-234b-4f9b-9d7a-c02b5749f28f.png">
-
-
-
-
 ![footer](https://capsule-render.vercel.app/api?type=waving&color=timeGradient&height=200&section=footer&text=Thanks&fontAlignY=70&fontSize=35)
 
 </div>
