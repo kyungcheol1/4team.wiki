@@ -5,7 +5,7 @@
 # ![Logo](https://user-images.githubusercontent.com/83705076/210174987-e68d2566-0258-4f93-be88-6ea95ab71fa2.svg)
 
 # 작업 내용
-<img width="=800" src="https://user-images.githubusercontent.com/83705076/210191756-ca45c9eb-b20b-4aa7-8d22-9cf1e0d2ea96.gif">
+<img width="=600" src="https://user-images.githubusercontent.com/83705076/210191756-ca45c9eb-b20b-4aa7-8d22-9cf1e0d2ea96.gif">
 
 # Team
 
