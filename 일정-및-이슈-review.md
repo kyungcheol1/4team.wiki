@@ -45,7 +45,7 @@ board와 admin이 수월해지기 때문에 user부터 완료
 
 배운내용
 
-1.fetch (맛만 살짝, 문법만 살짝)
-2.paging 기본 개념
-3. input, change event
-4. nunjuck 문법
+1.fetch (맛만 살짝, 문법만 살짝)    
+2.paging 기본 개념    
+3. input, change event   
+4. nunjuck 문법    
