@@ -17,6 +17,8 @@
 # 사용 스택
 <img src="https://img.shields.io/badge/HTML-blue?style=for-the-badge&logo=html"/>
 
+<img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white"/>
+
 ![footer](https://capsule-render.vercel.app/api?type=waving&color=timeGradient&height=200&section=footer&text=Thanks&fontAlignY=70&fontSize=35)
 
 </div>
