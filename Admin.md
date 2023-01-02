@@ -4,6 +4,9 @@
 # Admin User List 페이지
 ![image](https://user-images.githubusercontent.com/83705076/210191313-637279bc-79c0-4cc4-bb6c-3a9436079898.png)
 
+# Admin User Modify 페이지
+![image](https://user-images.githubusercontent.com/83705076/210192837-77a0534c-a86a-492c-990f-aafdaa0597cf.png)
+
 # Admin Board List 페이지
 ![image](https://user-images.githubusercontent.com/83705076/210191325-6c8fb9f2-9f2d-4890-a72a-cc2c297f82b9.png)
 
