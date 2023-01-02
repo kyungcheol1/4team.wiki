@@ -14,6 +14,13 @@
 | 이민수 | MAIN, ADMIN | <a href="https://github.com/cloudcoke"><img src="https://img.shields.io/badge/cloudcoke-6163ff?style=for-the-badge&logo=github"/></a> |
 | 이은지 | BOARD | <a href="https://github.com/mooddddd"><img src="https://img.shields.io/badge/mooddddd-9a62e6?style=for-the-badge&logo=github"/></a> |
 
+
+
+<img width="1208" alt="main" src="https://user-images.githubusercontent.com/118948009/210191352-45eddf49-234b-4f9b-9d7a-c02b5749f28f.png">
+
+
+
+
 ![footer](https://capsule-render.vercel.app/api?type=waving&color=timeGradient&height=200&section=footer&text=Thanks&fontAlignY=70&fontSize=35)
 
 </div>
