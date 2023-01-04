@@ -104,6 +104,26 @@ exports.insertreply = async (reply, writer, pageidx) => {
 
 view.js
 ```js
+const cretereply = document.querySelector("#reply > input");
+const comments = document.querySelector("#comments");
+const commentinput = document.querySelector("#commentinput");
+const query = window.location.search;
+const idx = query.split("=")[1];
+
+cretereply.addEventListener("keypress", async (e) => {
+    if (e.code === "Enter") {
+        // if (e.isComposing) return;
+        const message = {
+            content: cretereply.value,
+        };
+        const respone = await fetch(`http://localhost:3000/board/view/reply?index=${idx}`, {
+            method: "POST",
+            headers: {
+                Accept: "application/json",
+                "Content-Type": "application/json;charset=utf-8",
+            },
+            body: JSON.stringify(message),
+        });
         const reply = await respone.json();
         const comment = { writer: reply.writer, content: reply.content, registerDate: reply.registerDate };
         const child = viewReply(comment);
@@ -123,5 +143,6 @@ const viewReply = ({ writer, content, registerDate }) => {
     </li>
     `;
 };
+
 
 ```
