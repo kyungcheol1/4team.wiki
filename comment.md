@@ -99,3 +99,29 @@ exports.insertreply = async (reply, writer, pageidx) => {
   return result;
 };
 ```
+
+
+
+view.js
+```js
+        const reply = await respone.json();
+        const comment = { writer: reply.writer, content: reply.content, registerDate: reply.registerDate };
+        const child = viewReply(comment);
+        comments.innerHTML += child;
+        commentinput.value = "";
+    } else {
+        return;
+    }
+});
+
+const viewReply = ({ writer, content, registerDate }) => {
+    return `
+    <li>
+        <span id="reWriter">${writer}</span>
+        <span id="reContent">${content}</span>
+        <span id="reDate">${registerDate}</span>
+    </li>
+    `;
+};
+
+```
